@@ -18,7 +18,7 @@ kt.image.build_dataset(paths: List[str], labels: Union[Any, NoneType] = None, bs
 | **repeat** | *bool* | `True` | Whether to repeat the dataset after one pass. This should be `True` if it is the training split, and `False` for test.
 | **shuffle** | *int* | `1024` | Number of examples to start shuffling. If set to N, then the first N examples from paths will be randomly shuffled.
 
-
+---
 
 ## `build_augmenter`
 
@@ -37,6 +37,7 @@ _Build an augment function that will randomly flip the input image left-right an
 - If `with_labels` is `False`, then the output function will have this signature: `decode(path: str) -> tf.Tensor`
 
 
+---
 
 ## `build_decoder`
 
