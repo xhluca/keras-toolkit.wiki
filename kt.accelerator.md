@@ -1,7 +1,3 @@
-
-# `kt.accelerator`
-
-
 ## `auto_select`
 
 ```python
